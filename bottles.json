@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Stainless Steel Insulated Bottle",
+    "material": "Stainless Steel",
+    "capacity": "500–750 ml",
+    "weight": "350 g",
+    "usageDuration": "5–7 years",
+    "canUseHotOrCold": true,
+    "features": "Keeps drinks hot for 12 hours & cold for 24 hours, leak-proof, durable",
+    "use": "Gym, office, or travel",
+    "image": "https://example.com/images/stainless_steel_bottle.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Plastic BPA-Free Bottle",
+    "material": "BPA-free Plastic",
+    "capacity": "500–1000 ml",
+    "weight": "150 g",
+    "usageDuration": "1–2 years",
+    "canUseHotOrCold": false,
+    "features": "Lightweight, reusable, dishwasher safe",
+    "use": "Everyday use, school, outdoor activities",
+    "image": "https://example.com/images/plastic_bottle.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Glass Water Bottle with Silicone Sleeve",
+    "material": "Borosilicate Glass + Silicone Sleeve",
+    "capacity": "400–600 ml",
+    "weight": "400 g",
+    "usageDuration": "3–5 years",
+    "canUseHotOrCold": true,
+    "features": "Eco-friendly, doesn’t retain flavors, safe for hot and cold drinks",
+    "use": "Home, office, yoga, or travel",
+    "image": "https://example.com/images/glass_bottle.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Collapsible Silicone Bottle",
+    "material": "Food-grade Silicone",
+    "capacity": "500 ml",
+    "weight": "120 g",
+    "usageDuration": "2–3 years",
+    "canUseHotOrCold": false,
+    "features": "Foldable, lightweight, portable, leak-proof",
+    "use": "Hiking, camping, traveling",
+    "image": "https://example.com/images/silicone_bottle.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Sports Bottle with Straw",
+    "material": "Plastic or Stainless Steel",
+    "capacity": "600–800 ml",
+    "weight": "250 g",
+    "usageDuration": "2–4 years",
+    "canUseHotOrCold": true,
+    "features": "Built-in straw, spill-proof, easy to drink while exercising",
+    "use": "Gym, running, cycling, sports activities",
+    "image": "https://example.com/images/sports_bottle.jpg"
+  }
+]
